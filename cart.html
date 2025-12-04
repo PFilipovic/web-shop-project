@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web-shop</title>
+  <script src="https://kit.fontawesome.com/7e6c8f9f58.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fa-solid fa-shop" style="color: #000000; font-size: 30px;"></i></a></li>
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="products.html">Proizvodi</a></li>
+
+      <div class="nav-right">
+        <li><input type="text" name="search" placeholder="Pretražite proizvode..." id="pattern-search-input"></li>
+        <li><a href="cart.html"><i class="fa-solid fa-cart-shopping" style="color: #000000;"></i></a></li>
+        <section id="search-display" class="search-display"></section>
+      </div>
+    </ul>
+  </nav>
+
+  <div class="cart-page-wrapper">
+    <h1 class="cart-title">Vaša košarica:</h1>
+    <div id="cart-items-container"></div>
+    <div id="cart-total" class="cart-total"></div>
+    <button id="clear-cart-btn" class="cart-clear-btn">Isprazni košaricu</button>
+  </div>
+
+  <footer class="footer-home">
+    <div><h2 class="footer-title">Web-shop</h2></div>
+
+    <div>
+      <h3>Pravno</h3>
+      <p>Pravila privatnosti</p>
+      <p>Uvjeti korištenja</p>
+      <p>Povrat</p>
+    </div>
+
+    <div>
+      <h3>Pratite nas</h3>
+      <p>Facebook</p>
+      <p>Instagram</p>
+    </div>
+
+    <div>
+      <h3>Također pogledajte</h3>
+      <p><a href="products.html">Proizvodi</a></p>
+      <p><a href="cart.html">Košarica</a></p>
+      <p><a href="index.html">Početna</a></p>
+    </div>
+
+    <div class="copyright">
+        &copy; <span id="year"></span> Web-shop
+    </div>
+  </footer>
+    <script src="scripts/cart.js"></script>
+    <script src="scripts/search.js"></script>
+</body>
+</html>

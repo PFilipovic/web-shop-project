@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://kit.fontawesome.com/7e6c8f9f58.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <title>Web-shop</title>
+</head>
+
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fa-solid fa-shop" style="color: #000000; font-size: 30px;"></i></a></li>
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="products.html">Proizvodi</a></li>
+
+      <div class="nav-right">
+        <li><input type="text" name="search" placeholder="Pretražite proizvode..." id="pattern-search-input"></li>
+        <li><a href="cart.html"><i class="fa-solid fa-cart-shopping" style="color: #000000;"></i></a></li>
+        <section id="search-display" class="search-display"></section>
+      </div>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="w3-animate-opacity">Otkrijte savršen stil</h1>
+      <p class="w3-animate-opacity">Ekskluzivna kolekcija najnovijih trendova za svaku prigodu</p>
+      <a href="products.html" class="w3-animate-opacity" id="buy-button">
+        <button class="hero-button">Kupi odmah</button>
+      </a>
+    </div>
+  </section>
+
+  <section id="featured-products">
+    <h1>Istaknuti proizvodi</h1>
+    <div id="featured-container" class="product-container"></div>
+  </section>
+
+  <section id="new-products">
+    <h1>Novi proizvodi</h1>
+    <div id="new-container" class="product-container"></div>
+  </section>
+
+  <h1 class="category-title">Što nudimo</h1>
+
+  <section class="category-grid">
+    <a href="products.html">
+      <div class="category-box"><h3>Majice</h3></div>
+    </a>
+    <a href="products.html">
+      <div class="category-box"><h3>Hlače</h3></div>
+    </a>
+    <a href="products.html">
+      <div class="category-box"><h3>Tenisice</h3></div>
+    </a>
+    <a href="products.html">
+      <div class="category-box"><h3>Torbe</h3></div>
+    </a>
+  </section>
+
+  <footer class="footer-home">
+    <div><h2 class="footer-title">Web-shop</h2></div>
+
+    <div>
+      <h3>Pravno</h3>
+      <p>Pravila privatnosti</p>
+      <p>Uvjeti korištenja</p>
+      <p>Povrat</p>
+    </div>
+
+    <div>
+      <h3>Pratite nas</h3>
+      <p>Facebook</p>
+      <p>Instagram</p>
+    </div>
+
+    <div>
+      <h3>Također pogledajte</h3>
+      <p><a href="products.html">Proizvodi</a></p>
+      <p><a href="cart.html">Košarica</a></p>
+      <p><a href="index.html">Početna</a></p>
+    </div>
+
+    <div class="copyright">
+      &copy; <span id="year"></span> Web-shop
+    </div>
+  </footer>
+
+  <script src="scripts/script.js" type="module"></script>
+  <script src="scripts/search.js" type="module"></script>
+</body>
+</html>
